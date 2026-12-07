@@ -1,8 +1,8 @@
 {
   "model_version": "regime-v1.1.0",
-  "trained_at": "2026-11-30T18:58:34.299351+00:00",
+  "trained_at": "2026-12-07T19:02:17.493556+00:00",
   "sklearn_version": "1.8.0",
-  "git_sha": "7f36b73cae981fa26df8060e50d6ea5388027b14",
+  "git_sha": "e5844c0fb8c6051714de63105eb49eacf37c19dc",
   "estimator": "HistGradientBoostingClassifier",
   "config": {
     "model_version": "regime-v1.1.0",
@@ -58,70 +58,70 @@
     ]
   },
   "training_window": {
-    "start": "2012-11-07",
-    "end": "2026-11-13",
+    "start": "2012-11-14",
+    "end": "2026-11-20",
     "rows": 3526
   },
   "class_distribution": {
     "risk_on": 1881,
-    "neutral": 901,
-    "volatile": 550,
-    "stress": 194
+    "neutral": 896,
+    "volatile": 551,
+    "stress": 198
   },
   "metrics": {
-    "cv_macro_f1_mean": 0.2807,
-    "cv_accuracy_mean": 0.4508,
-    "holdout_accuracy": 0.5198,
-    "holdout_macro_f1": 0.3583,
-    "elevated_risk_auc": 0.7331,
+    "cv_macro_f1_mean": 0.2771,
+    "cv_accuracy_mean": 0.4569,
+    "holdout_accuracy": 0.5127,
+    "holdout_macro_f1": 0.3543,
+    "elevated_risk_auc": 0.7453,
     "baseline_majority_class": "risk_on",
     "baseline_accuracy": 0.5071,
     "per_class": {
       "risk_on": {
-        "precision": 0.616,
-        "recall": 0.81,
-        "f1-score": 0.7
+        "precision": 0.622,
+        "recall": 0.799,
+        "f1-score": 0.699
       },
       "neutral": {
-        "precision": 0.457,
-        "recall": 0.181,
-        "f1-score": 0.259
+        "precision": 0.393,
+        "recall": 0.197,
+        "f1-score": 0.263
       },
       "volatile": {
-        "precision": 0.238,
-        "recall": 0.366,
-        "f1-score": 0.288
+        "precision": 0.227,
+        "recall": 0.301,
+        "f1-score": 0.259
       },
       "stress": {
-        "precision": 0.267,
-        "recall": 0.143,
-        "f1-score": 0.186
+        "precision": 0.263,
+        "recall": 0.156,
+        "f1-score": 0.196
       }
     },
     "confusion_matrix": [
       [
-        290,
-        26,
-        42,
-        0
-      ],
-      [
-        151,
-        43,
+        286,
         40,
+        31,
+        1
+      ],
+      [
+        144,
+        46,
+        39,
         4
       ],
       [
-        29,
-        16,
         30,
-        7
+        19,
+        25,
+        9
       ],
       [
-        1,
-        9,
-        14,
-        4
+        0,
+        12,
+        15,
+        5
       ]
     ],
     "confusion_labels": [
@@ -133,21 +133,21 @@
     "holdout_size": 706
   },
   "feature_importances": {
-    "vix_level": 0.17501,
-    "vol_63d": 0.14572,
-    "golden_cross": 0.09675,
-    "mom_60d": 0.08799,
-    "yield_slope": 0.08295,
-    "vol_ratio": 0.07974,
-    "vol_21d": 0.0561,
-    "qqq_spy_spread": 0.05019,
-    "qqq_trend": 0.04003,
-    "vix_change_5d": 0.02992,
-    "drawdown": 0.02711,
-    "trend_sma50": 0.02678,
-    "mom_20d": 0.02361,
-    "vix_term": 0.02356,
-    "trend_sma200": 0.00494
+    "vix_level": 0.18793,
+    "vol_63d": 0.14619,
+    "golden_cross": 0.09212,
+    "mom_60d": 0.08783,
+    "vol_ratio": 0.08735,
+    "yield_slope": 0.08217,
+    "vol_21d": 0.05843,
+    "qqq_spy_spread": 0.05361,
+    "qqq_trend": 0.0345,
+    "drawdown": 0.02869,
+    "mom_20d": 0.02837,
+    "vix_change_5d": 0.02645,
+    "trend_sma50": 0.02565,
+    "vix_term": 0.02529,
+    "trend_sma200": 0.00766
   },
   "feature_medians": {
     "trend_sma200": 0.067266,
@@ -155,16 +155,16 @@
     "golden_cross": 0.049374,
     "mom_20d": 0.016239,
     "mom_60d": 0.040748,
-    "vol_21d": 0.119004,
-    "vol_63d": 0.124643,
-    "vol_ratio": 0.828339,
+    "vol_21d": 0.119003,
+    "vol_63d": 0.124743,
+    "vol_ratio": 0.828345,
     "drawdown": -0.014083,
     "vix_level": 16.049999,
     "vix_change_5d": -0.17,
-    "vix_term": 0.881727,
+    "vix_term": 0.881778,
     "qqq_trend": 0.086559,
     "qqq_spy_spread": 0.004249,
-    "yield_slope": 1.074
+    "yield_slope": 1.071
   },
   "data_coverage": {
     "sources_present": [
@@ -176,8 +176,8 @@
       "vix3m"
     ],
     "sources_missing": [],
-    "spy_start": "2011-11-04",
-    "spy_end": "2026-11-30",
+    "spy_start": "2011-11-11",
+    "spy_end": "2026-12-07",
     "observations": 3788
   }
 }
